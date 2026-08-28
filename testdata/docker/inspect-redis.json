@@ -1,0 +1,15 @@
+{
+  "Id": "77cd0e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5",
+  "Name": "/shop-redis",
+  "State": {"Status": "running", "Running": true, "Pid": 28455},
+  "Config": {
+    "Image": "redis:7-alpine",
+    "Cmd": ["redis-server"],
+    "Env": ["REDIS_ARGS=--appendonly yes"],
+    "Labels": {
+      "com.docker.compose.project": "shop",
+      "com.docker.compose.service": "redis"
+    }
+  },
+  "NetworkSettings": {"Networks": {"shop_default": {}}}
+}

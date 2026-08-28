@@ -1,0 +1,6 @@
+    1     0     0 Thu Aug 27 09:00:01 2026     /sbin/launchd
+  581     1     0 Thu Aug 27 09:00:08 2026     /usr/libexec/rapportd
+18292   901   501 Thu Aug 27 21:14:32 2026     /Users/dev/.nvm/versions/node/v22.19.0/bin/node
+18450   901   501 Thu Aug 27 21:15:02 2026     /Users/dev/.nvm/versions/node/v22.19.0/bin/node
+28391 28100     0 Thu Aug 27 19:02:11 2026     /usr/lib/postgresql/16/bin/postgres
+80226  1002   501 Thu Aug 27 10:11:12 2026     /Applications/Arc.app/Contents/Frameworks/Arc Helper.app/Contents/MacOS/Arc Helper

@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "93ab5f0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2",
+    "Names": ["/shop-postgres"],
+    "Image": "postgres:16",
+    "ImageID": "sha256:aaaa",
+    "Command": "docker-entrypoint.sh postgres",
+    "State": "running",
+    "Status": "Up 2 hours",
+    "Ports": [
+      {"IP": "0.0.0.0", "PrivatePort": 5432, "PublicPort": 5432, "Type": "tcp"},
+      {"PrivatePort": 9187, "Type": "tcp"}
+    ],
+    "Labels": {
+      "com.docker.compose.project": "shop",
+      "com.docker.compose.service": "postgres"
+    },
+    "NetworkSettings": {"Networks": {"shop_default": {}}},
+    "Mounts": [
+      {"Type": "volume", "Name": "shop_pgdata", "Destination": "/var/lib/postgresql/data"}
+    ]
+  },
+  {
+    "Id": "77cd0e1f2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5",
+    "Names": ["/shop-redis"],
+    "Image": "redis:7-alpine",
+    "Command": "redis-server",
+    "State": "running",
+    "Status": "Up 2 hours",
+    "Ports": [{"IP": "127.0.0.1", "PrivatePort": 6379, "PublicPort": 6379, "Type": "tcp"}],
+    "Labels": {
+      "com.docker.compose.project": "shop",
+      "com.docker.compose.service": "redis"
+    },
+    "NetworkSettings": {"Networks": {"shop_default": {}}},
+    "Mounts": []
+  },
+  {
+    "Id": "11ee22ff33aa44bb55cc66dd77ee88ff99001122334455667788990011223344",
+    "Names": ["/old-mysql"],
+    "Image": "mysql:8",
+    "Command": "mysqld",
+    "State": "exited",
+    "Status": "Exited (0) 3 days ago",
+    "Ports": [],
+    "Labels": {},
+    "NetworkSettings": {"Networks": {"bridge": {}}},
+    "Mounts": []
+  }
+]

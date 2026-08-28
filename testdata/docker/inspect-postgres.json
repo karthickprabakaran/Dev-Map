@@ -1,0 +1,19 @@
+{
+  "Id": "93ab5f0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2",
+  "Name": "/shop-postgres",
+  "State": {"Status": "running", "Running": true, "Pid": 28391},
+  "Config": {
+    "Image": "postgres:16",
+    "Cmd": ["postgres"],
+    "Env": [
+      "POSTGRES_PASSWORD=hunter2",
+      "POSTGRES_USER=shop",
+      "PGDATA=/var/lib/postgresql/data"
+    ],
+    "Labels": {
+      "com.docker.compose.project": "shop",
+      "com.docker.compose.service": "postgres"
+    }
+  },
+  "NetworkSettings": {"Networks": {"shop_default": {}}}
+}

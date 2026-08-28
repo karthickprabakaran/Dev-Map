@@ -1,0 +1,6 @@
+p18292
+fcwd
+n/Users/dev/projects/shop/api
+p18450
+fcwd
+n/Users/dev/projects/shop/web

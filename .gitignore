@@ -1,0 +1,29 @@
+# Build artifacts
+bin/
+dist/
+/devmap
+*.exe
+
+# Test & coverage output
+coverage.out
+coverage.html
+*.test
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Editor / OS cruft
+.DS_Store
+.idea/
+*.swp
+.vscode/*
+!.vscode/extensions.json
